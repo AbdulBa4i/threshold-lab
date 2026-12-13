@@ -1,6 +1,6 @@
 # Threshold Lab | Machine learning evaluation in Python
 
-**Abdul Bari Siddiqia** · [GitHub](https://github.com/AbdulBa4i)
+**Abdul Bari Siddiqua** · [GitHub](https://github.com/AbdulBa4i)
 
 Explore how a classification threshold changes false alarms and missed predictions, then implement the metrics in Python.
 

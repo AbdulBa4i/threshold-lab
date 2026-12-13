@@ -1,6 +1,6 @@
 Write-Host "===================================================================" -ForegroundColor Cyan
 Write-Host "  Threshold Lab - Machine learning evaluation in Python" -ForegroundColor Cyan
-Write-Host "  Portfolio edition by Abdul Bari Siddiqia" -ForegroundColor Yellow
+Write-Host "  Portfolio edition by Abdul Bari Siddiqua" -ForegroundColor Yellow
 Write-Host "===================================================================" -ForegroundColor Cyan
 Write-Host ""
 

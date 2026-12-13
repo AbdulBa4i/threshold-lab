@@ -4,7 +4,7 @@ cd /d "%~dp0"
 
 echo ===================================================================
 echo   Threshold Lab - Machine learning evaluation in Python
-echo   Portfolio edition by Abdul Bari Siddiqia
+echo   Portfolio edition by Abdul Bari Siddiqua
 echo ===================================================================
 echo.
 echo [1/2] Verifying Python 3 environment...
