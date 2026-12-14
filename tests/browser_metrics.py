@@ -14,7 +14,21 @@ with sync_playwright() as playwright:
     expect(page.locator("#recall")).to_have_text("75.0%")
     if len(sys.argv) > 2:
         page.screenshot(path=sys.argv[2], full_page=True)
-    page.locator("#cutoff").press("End")
+    # A late order scored exactly 33. Crossing that score changes recall
+    # without changing the number of false alarms.
+    cutoff = page.locator("#cutoff")
+    cutoff.fill("34")
+    expect(page.locator("#recall")).to_have_text("75.0%")
+    expect(page.locator("#fp")).to_have_text("4")
+    cutoff.press("ArrowLeft")
+    expect(cutoff).to_have_value("33")
+    expect(page.locator("#tp")).to_have_text("4")
+    expect(page.locator("#fp")).to_have_text("4")
+    expect(page.locator("#fn")).to_have_text("0")
+    expect(page.locator("#tn")).to_have_text("4")
+    expect(page.locator("#precision")).to_have_text("50.0%")
+    expect(page.locator("#recall")).to_have_text("100.0%")
+    cutoff.press("End")
     expect(page.locator("#precision")).to_have_text("N/A")
     page.locator("#cutoff").press("Home")
     expect(page.locator("#recall")).to_have_text("100.0%")
